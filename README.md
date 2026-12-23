@@ -8,6 +8,14 @@ When is it nice out for camping? We looked at typical highs, lows and rain at 7,
 
 <img src="img/peak.svg" width="26" alt=""> **Beat the heat:** a typical July high drops from 86° under 1,000 feet to 72° above 9,000
 
+## <img src="img/compass.svg" width="26" alt=""> Why We Made This
+
+Most "best time to camp" advice covers a whole state at once, or uses the weather in its biggest city. Campgrounds usually aren't in the city. They're up a mountain, on a lake or out in the desert, where it can be 20 degrees different. So we looked at the campgrounds themselves.
+
+It's handy if you're picking a month for a trip, choosing between two states, or writing about either one.
+
+**How to read it:** start with your state's best month, then look at the share next to it. A high share means you can go almost anywhere in the state that month. A low share means it depends a lot on where you camp, so check the campground first.
+
 ## <img src="img/cal.svg" width="26" alt=""> Comfortable Campgrounds by Month
 
 <img src="img/months.svg" width="420" alt="Bar chart of comfortable campgrounds for each month, January to December">
@@ -28,6 +36,8 @@ When is it nice out for camping? We looked at typical highs, lows and rain at 7,
 | December | 205 | 3% |
 
 "Comfortable" means a typical high of 60 to 88 degrees, a typical low of 35 or more, and under 3 inches of rain in the month. By that measure, 1,817 campgrounds have no comfortable month at all. For 1,715 of those the temperatures are fine and rain is what rules them out.
+
+Rain is why much of the East scores low. Three inches or more in a month doesn't ruin a trip, but it does mean you should pack for it. If you don't mind some rain, plenty of those campgrounds are pleasant.
 
 ## <img src="img/peak.svg" width="26" alt=""> How Much Elevation Helps in July
 
@@ -96,6 +106,8 @@ The little bars run January to December. Orange marks the best month. The share 
 | West Virginia | 68 | <img src="img/states/west-virginia.svg" width="110" alt="West Virginia by month"> | October | 37% | 6% |
 | Wisconsin | 120 | <img src="img/states/wisconsin.svg" width="110" alt="Wisconsin by month"> | September | 8% | 27% |
 | Wyoming | 216 | <img src="img/states/wyoming.svg" width="110" alt="Wyoming by month"> | July | 97% | 85% |
+
+**The pattern:** in the Mountain West, summer is the season, and high campgrounds stay cool. In much of the South, October and November are better, once the heat lets up. Florida peaks in December.
 
 States with only a few campgrounds can swing a lot, so read those rows with care. 
 
